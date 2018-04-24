@@ -28,7 +28,8 @@ Here, I have chosen batch size as my parameter to differentiate the accuracy.
 
 Evaluation & Discussion:
 On training the data, we get the following graph as a result from the logs session.
-
+https://github.com/harshasaranam/deep-learning/blob/master/Assignment-02/documentation/1.PNG
+https://github.com/harshasaranam/deep-learning/blob/master/Assignment-02/documentation/2.PNG
  
 
  
@@ -36,8 +37,7 @@ On training the data, we get the following graph as a result from the logs sessi
 
 
 The code that we executed to provide the graph and trained.
- 
-
+ https://github.com/harshasaranam/deep-learning/blob/master/Assignment-02/documentation/3.PNG
  
 
 
@@ -46,6 +46,7 @@ The code that we executed to provide the graph and trained.
 
 After changing the batch size parameter,
  
+https://github.com/harshasaranam/deep-learning/blob/master/Assignment-02/documentation/4.PNG
 On changing the batch size, the time taking to process the data is slow, but accuracy increases.
 Batch size is increased from 64 to 256, to differentiate.
 
